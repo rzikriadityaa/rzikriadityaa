@@ -16,7 +16,7 @@ Name       : Raja Zikri Aditya Abdullah
 Nickname   : Zikri / Ziks
 Age        : 16 Years Old
 Location   : Rengat, Indragiri Hulu, Riau, Indonesia
-School     : SMKN 1 RENGAT
+School     : SMK Negeri 1 Rengat
 ```
 
 I am an **11th-grade Vocational High School Student** majoring in **Computer Network and Telecommunication Engineering**. I am Exploring Artificial Intelligence, with a Strong Interest in **Generative AI**, **AI-Assisted Development**, and **Structured Prompting**. I Believe AI is more than just a tool: it is a Technology that can Help turn Ideas into Practical Solutions.
