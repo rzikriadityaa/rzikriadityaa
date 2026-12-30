@@ -30,10 +30,10 @@
 
 <p align="center">
   <img
-    src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-58A6FF?style=for-the-badge"
+    src="https://img.shields.io/badge/🎯%20FOCUS-Artificial%20Intelligence-58A6FF?style=for-the-badge"
     alt="Focus: Artificial Intelligence">
   <img
-    src="https://img.shields.io/badge/STATUS-Student%20%2F%20Learner-A5D6FF?style=for-the-badge"
+    src="https://img.shields.io/badge/💼%20STATUS-Student%20%2F%20Learner-A5D6FF?style=for-the-badge"
     alt="Status: Student and Learner">
 </p>
 
@@ -82,12 +82,12 @@ You can find me across different social media platforms where I connect with oth
 My interests revolve around several areas of technology:
 | Field | Interest |
 |---|---|
-| Artificial Intelligence | Exploring AI capabilities, concepts, and practical applications. |
-| Generative AI | Understanding generative models and their potential uses. |
-| Prompt Engineering | Learning to create clear, contextual, and goal-oriented instructions for AI. |
-| AI-Assisted Development | Exploring how AI can support development and problem-solving. |
-| Web Development | Exploring websites and digital platforms. |
-| Emerging Technologies | Discovering new tools, ideas, and technological innovations. |
+| 🤖 Artificial Intelligence | Exploring AI capabilities, concepts, and practical applications. |
+| ✨ Generative AI | Understanding generative models and their potential uses. |
+| 📝 Prompt Engineering | Learning to create clear, contextual, and goal-oriented instructions for AI. |
+| 💻 AI-Assisted Development | Exploring how AI can support development and problem-solving. |
+| 🌐 Web Development | Exploring websites and digital platforms. |
+| 🔎 Emerging Technologies | Discovering new tools, ideas, and technological innovations. |
 
 ---
 
