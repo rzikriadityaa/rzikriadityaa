@@ -1,100 +1,224 @@
-<picture data-importer="pacman">
+ <!-- ========================================= -->
+<!--             CONTRIBUTION GRAPH            -->
+<!-- ========================================= -->
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zikssu/zikssu/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zikssu/zikssu/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/zikssu/zikssu/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/zikssu/zikssu/pacman-output/pacman-contribution-graph.svg?game=pacman" width="100%">
 </picture>
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1a1b27&height=200&section=header&text=Raja%20Zikri%20Aditya%20%20Abdullah&fontSize=40&fontColor=c9d1d9&fontAlignY=38&animation=fadeIn" width="100%" />
+<!-- ========================================= -->
+<!--                HEADER BANNER              -->
+<!-- ========================================= -->
 
-<h3 align="center">AI Practitioner - GenAI Specialist</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F2937&height=220&section=header&text=Raja%20Zikri%20Aditya%20Abdullah&fontSize=38&fontColor=E6EDF3&fontAlignY=38&animation=fadeIn" width="100%">
+
+<h3 align="center">AI Enthusiast & Technology Explorer</h3>
+
+<p align="center">
+  <i>Exploring Artificial Intelligence, Prompt Engineering, and Web Development.</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-58A6FF?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence">
+  <img src="https://img.shields.io/badge/Status-Student%20%2F%20Learner-A5D6FF?style=for-the-badge&logo=bookstack&logoColor=black" alt="Student and Learner">
+</p>
+
+---
+
+<!-- ========================================= -->
+<!--                  ABOUT ME                 -->
+<!-- ========================================= -->
 
 ## 👤 About Me
 
-```yaml
-Name       : Raja Zikri Aditya Abdullah
-Nickname   : Zikri / Ziks
-Age        : 16 Years Old
-Location   : Rengat, Indragiri Hulu, Riau, Indonesia
-School     : SMK Negeri 1 Rengat
-```
+I'm a **Vocational High School Student** majoring in **Computer Network and Telecommunication Engineering**, with a strong interest in **Artificial Intelligence (AI)** and emerging technologies.
 
-I am an **11th-grade Vocational High School Student** majoring in **Computer Network and Telecommunication Engineering**. I am Exploring Artificial Intelligence, with a Strong Interest in **Generative AI**, **AI-Assisted Development**, and **Structured Prompting**. I Believe AI is more than just a tool: it is a Technology that can Help turn Ideas into Practical Solutions.
+I'm particularly curious about how AI can help people solve problems, enhance creativity, and transform ideas into practical solutions.
 
----
+My current interests include:
 
-### 🤖 Areas of Focus
+- Artificial Intelligence and Generative AI
+- Prompt Engineering and structured AI instructions
+- AI-assisted development and experimentation
+- Web Development and digital platforms
 
-- 🎯 **Focus:** Generative AI, AI-Assisted Development, and Practical AI Applications.
-- 🧠 **Specialization:** Prompt Engineering and Designing Structured Instructions that Help AI Produce Clear, Organized, and Useful outputs.
-- 🛠️ **Exploring:** Large Language Models (LLMs), AI Workflows, AI-Assisted Coding, and ways to Integrate Generative AI into Projects.
-- 💡 **Approach:** Turning Ideas into Structured Prompts, Workflows, and Practical Solutions with the Help of AI.
-- 🌱 **Learning:** Continuously Improving my Understanding of Generative AI, Programming, and Technology.
-- 🔭 **Current Projects:** Building Personal Projects and Experimenting with how Generative AI can Support Development and Problem-Solving.
-- 🤝 **Collaboration:** Open to Learning, Sharing Ideas, and Collaborating on Projects related to AI and Technology.
-- ⚡ **Fun Fact:** When I need a Break from AI Experiments or Coding, I Enjoy playing Basketball or Relaxing with Games at home.
+I enjoy exploring new technologies, experimenting with AI tools, and continuously improving my understanding of how technology works.
 
 ---
 
-### 🧩 My Current Direction
+<!-- ========================================= -->
+<!--              AREAS OF INTEREST            -->
+<!-- ========================================= -->
+
+## 🤖 Areas of Interest
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Artificial Intelligence</h3>
+      Exploring AI capabilities and understanding how intelligent technologies can support problem-solving and creativity.
+    </td>
+    <td width="50%" valign="top">
+      <h3>✨ Prompt Engineering</h3>
+      Learning how to structure instructions and communicate effectively with AI to produce relevant and useful outputs.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 Generative AI</h3>
+      Exploring generative models and their potential applications in everyday tasks and digital projects.
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 AI-Assisted Development</h3>
+      Experimenting with AI as a development assistant to turn ideas into practical projects.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Web Development</h3>
+      Exploring the development of websites and digital platforms while building programming fundamentals.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔍 Technology Exploration</h3>
+      Discovering new tools, technologies, and opportunities to expand my technical knowledge.
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- ========================================= -->
+<!--                 MY APPROACH               -->
+<!-- ========================================= -->
+
+## 🧩 My Approach
+
+I believe meaningful technological progress comes from curiosity, experimentation, and continuous learning.
+
+My approach:
 
 ```text
-Artificial Intelligence
-        │
-        └── Generative AI
-              │
-              ├── Prompt Engineering
-              ├── AI-Assisted Development
-              ├── LLM Exploration
-              ├── AI Workflows
-              └── Practical AI Applications
+       CURIOSITY
+           │
+           ▼
+   EXPLORE TECHNOLOGY
+           │
+           ▼
+  UNDERSTAND & EXPERIMENT
+           │
+           ▼
+     APPLY KNOWLEDGE
+           │
+           ▼
+  BUILD PRACTICAL SOLUTIONS
 ```
 
-> **"Don't just use AI. Learn how to structure it, guide it, and turn it into something useful."**
+Rather than simply using existing tools, I want to understand their capabilities, explore their possibilities, and discover how they can be applied to real-world problems.
 
 ---
 
-### 🚀 What I'm Building
+<!-- ========================================= -->
+<!--               WHAT I'M BUILDING           -->
+<!-- ========================================= -->
 
-I am Interested in Creating Projects where **Generative AI is part of the Development Process**, from turning Ideas into Structured Plans andPprompts to Assisting with Coding and Building Practical Solutions.
+## 🚀 What I'm Building
 
-My Goal is to Grow from **AI User → AI Practitioner → GenAI Specialist** through hands-on Projects and Consistent Learning.
+I enjoy experimenting with technology and developing personal projects to improve my practical understanding.
+
+### 🤖 Custom Discord Bot
+
+One of my previous projects was a custom Discord Bot developed with assistance from Artificial Intelligence.
+
+This project was part of my exploration of AI-assisted development and practical technology applications.
+
+### 🌐 Future Exploration
+
+I'm also interested in developing:
+
+- Websites and digital platforms.
+- Practical applications supported by AI.
+- Personal tools and digital solutions.
+
+My goal is to gradually improve my development skills through experimentation and hands-on projects.
+
+---
+
+<!-- ========================================= -->
+<!--               CURRENTLY LEARNING          -->
+<!-- ========================================= -->
+
+## 📚 Currently Learning
+
+| Area | Learning Focus |
+|---|---|
+| 🤖 Artificial Intelligence | Generative AI |
+| ✨ Prompt Engineering | Structured prompting and AI instructions |
+| 🧠 AI Technology | Large Language Models (LLMs) |
+| 💻 Development | AI-assisted coding |
+| 🌐 Web | Web Development |
+| 🐍 Programming | Programming Fundamentals |
+
+I'm continuously exploring these areas while building a stronger foundation in technology and development.
 
 ---
 
-### 📚 Currently Learning
+<!-- ========================================= -->
+<!--                 FUTURE GOALS              -->
+<!-- ========================================= -->
 
-- 🤖 Generative AI
-- ✨ Prompt Engineering
-- 🧠 Large Language Models (LLMs)
-- 💻 AI-Assisted Coding
-- 🔧 AI Workflows & Automation
-- 🌐 Web Development
-- 🖥️ Computer Networking
-- 🐍 Programming Fundamentals
+## 🎯 Future Goals
+
+I'm working toward developing my knowledge, practical experience, and professional capabilities in technology.
+
+My long-term aspirations include:
+
+- **AI Engineer**: Developing deeper technical knowledge and building practical solutions involving Artificial Intelligence.
+- **Freelancer**: Working independently on digital projects and providing useful technology solutions.
+- **Content Creator**: Sharing knowledge, learning experiences, and insights about technology.
+
+I believe these goals can develop through consistent learning, experimentation, and real-world project experience.
+
+---
+
+<!-- ========================================= -->
+<!--              BEYOND TECHNOLOGY            -->
+<!-- ========================================= -->
+
+## 🌱 Beyond Technology
+
+Outside the technology field, I also enjoy exploring different interests.
+
+- 🏀 Basketball
+- 🎮 Gaming
+- 📖 Reading
+- 💡 Creative Exploration
 
 ---
 
-### 🏗️ Tech Journey
+<!-- ========================================= -->
+<!--              PERSONAL PHILOSOPHY          -->
+<!-- ========================================= -->
 
-**Computer Network and Telecommunication Engineering**  
-↓  
-**Programming and Web Development**  
-↓  
-**AI-Assisted Development**  
-↓  
-**Generative AI**  
-↓  
-**AI Practitioner | GenAI Specialist**
+## 💭 Personal Philosophy
+
+> **"Explore, Learn, Build, and Innovate."**
+
+Every discovery is an opportunity to learn. Every experiment is a chance to improve. Every idea has the potential to become something useful.
 
 ---
+
+<!-- ========================================= -->
+<!--                    FOOTER                 -->
+<!-- ========================================= -->
 
 <div align="center">
 
-### 🌟 Let's Build Something With AI
+### 🌟 AI Enthusiast & Technology Explorer
 
-*Keep learning. Build Practical Solutions. Grow with Technology.*
+**Keep Exploring. Keep Learning. Keep Building.**
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1a1b27&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F2937&height=130&section=footer" width="100%">
