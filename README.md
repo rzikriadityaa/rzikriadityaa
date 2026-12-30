@@ -34,7 +34,7 @@ I'm a **Vocational High School Student** majoring in **Computer Network and Tele
 
 I'm curious about how AI works, how people can interact with it effectively, and how technology can turn ideas into practical solutions. As a learner, I believe progress comes from **curiosity, experimentation, and continuous improvement**.
 
-## 🌐 Connect
+## 🌐 Social Media
 You can find me across different social media platforms where I connect with others, share experiences, and explore various interests.
 <p align="center">
   <a href="https://instagram.com/rajazikriadityaabdullah_" target="_blank" rel="noopener noreferrer">
