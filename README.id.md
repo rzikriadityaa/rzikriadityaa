@@ -37,7 +37,7 @@ Saya penasaran tentang cara kerja AI, bagaimana orang dapat berinteraksi dengann
 
 ## 🌐 Terhubung
 
-<p>
+<p align="center">
   <a href="https://instagram.com/rajazikriadityaabdullah_" target="_blank" rel="noopener noreferrer">
     <img src="./assets/logo/social-media/instagram.webp" alt="Instagram" height="60" width="60" loading="lazy">
   </a>
@@ -79,7 +79,7 @@ Eksperimen ini merupakan bagian dari proses belajar awal saya. Saya terus mengem
 
 Saya senang menjelajahi berbagai platform AI dan memahami bagaimana kemampuannya dapat mendukung pembelajaran, kreativitas, serta pemecahan masalah sehari-hari.
 
-<p>
+<p align="center">
   <a href="https://openai.com/" target="_blank" rel="noopener noreferrer">
     <img src="./assets/logo/ai/openai.webp" alt="OpenAI" height="60" width="60" loading="lazy">
   </a>

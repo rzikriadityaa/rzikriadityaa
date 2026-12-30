@@ -37,7 +37,7 @@ I'm curious about how AI works, how people can interact with it effectively, and
 
 ## 🌐 Connect
 
-<p>
+<p align="center">
   <a href="https://instagram.com/rajazikriadityaabdullah_" target="_blank" rel="noopener noreferrer">
     <img src="./assets/logo/social-media/instagram.webp" alt="Instagram" height="60" width="60" loading="lazy">
   </a>
@@ -79,7 +79,7 @@ These experiments are part of my early learning process. I'm gradually developin
 
 I enjoy exploring different AI platforms and discovering how their capabilities can support learning, creativity, and everyday problem-solving.
 
-<p>
+<p align="center">
   <a href="https://openai.com/" target="_blank" rel="noopener noreferrer">
     <img src="./assets/logo/ai/openai.webp" alt="OpenAI" height="60" width="60" loading="lazy">
   </a>
