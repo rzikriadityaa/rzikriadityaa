@@ -30,12 +30,14 @@
 </p>
 
 ## 👤 Tentang Saya
-
 Saya adalah **siswa SMK** dengan jurusan **Teknik Jaringan dan Telekomunikasi**, serta memiliki ketertarikan kuat pada **Artificial Intelligence (AI)** dan teknologi yang sedang berkembang.
 
 Saya penasaran tentang cara kerja AI, bagaimana orang dapat berinteraksi dengannya secara efektif, dan bagaimana teknologi dapat mengubah ide menjadi solusi praktis. Sebagai pembelajar, saya percaya bahwa kemajuan lahir dari **rasa ingin tahu, eksperimen, dan perbaikan berkelanjutan**.
 
+
+
 ## 🌐 Terhubung
+Anda dapat menemukan saya di berbagai platform media sosial, tempat saya berinteraksi dengan orang lain, berbagi pengalaman, serta mengeksplorasi beragam minat.
 
 <p align="center">
   <a href="https://instagram.com/rajazikriadityaabdullah_" target="_blank" rel="noopener noreferrer">
@@ -51,8 +53,9 @@ Saya penasaran tentang cara kerja AI, bagaimana orang dapat berinteraksi dengann
   </a>
 </p>
 
-## 🎯 Fokus & Pembelajaran
 
+
+## 🎯 Fokus & Pembelajaran
 Saya membangun fondasi melalui rasa ingin tahu dan eksplorasi langsung.
 
 | Bidang | Yang sedang saya pelajari |
@@ -64,10 +67,10 @@ Saya membangun fondasi melalui rasa ingin tahu dan eksplorasi langsung.
 | 🌐 Web Development | Website, platform digital, dan dasar-dasar pemrograman. |
 | 🔎 Emerging Technologies | Tools, ide, dan inovasi teknologi yang sedang berkembang. |
 
+
+
 ## 🧪 Eksperimen
-
 Saya mulai mempelajari Prompt Engineering melalui eksperimen sederhana dan interaksi praktis dengan AI:
-
 - Menulis instruksi dengan konteks dan tujuan yang jelas.
 - Menggunakan instruksi berbasis peran untuk mengarahkan respons AI.
 - Menyempurnakan prompt ketika hasilnya belum sesuai harapan.
@@ -75,8 +78,9 @@ Saya mulai mempelajari Prompt Engineering melalui eksperimen sederhana dan inter
 
 Eksperimen ini merupakan bagian dari proses belajar awal saya. Saya terus mengembangkan pemahaman yang lebih terstruktur tentang teknik prompting dan cara menerapkannya secara efektif.
 
-## 🛠️ Platform AI yang Dijelajahi
 
+
+## 🛠️ Platform AI yang Dijelajahi
 Saya senang menjelajahi berbagai platform AI dan memahami bagaimana kemampuannya dapat mendukung pembelajaran, kreativitas, serta pemecahan masalah sehari-hari.
 
 <p align="center">
@@ -93,8 +97,9 @@ Saya senang menjelajahi berbagai platform AI dan memahami bagaimana kemampuannya
   </a>
 </p>
 
-## 🧭 Cara Saya Belajar
 
+
+## 🧭 Cara Saya Belajar
 Saya percaya bahwa memahami teknologi membutuhkan **rasa ingin tahu, eksperimen, dan konsistensi**. Belajar bukan hanya tentang menambah pengetahuan, tetapi juga menjelajahi kemungkinan, menguji ide, dan mengubah pemahaman menjadi pengalaman praktis.
 
 ```mermaid
@@ -132,17 +137,20 @@ Tahapan ini saling terhubung, bukan langkah yang terpisah. Setiap eksperimen dap
 
 > **"Stay Curious. Explore Possibilities. Turn Knowledge into Experience."**
 
+
+
 ## 🎯 Tujuan Jangka Panjang
-
 Tujuan jangka panjang saya dibangun melalui pembelajaran berkelanjutan dan pengalaman langsung:
-
 - **AI Engineer** — membangun dan menerapkan solusi AI yang praktis.
 - **Freelancer** — bekerja secara mandiri pada proyek digital yang bermanfaat.
 - **Content Creator** — membagikan pengetahuan, pengalaman belajar, dan wawasan teknologi.
 
-## 🌱 Di Luar Teknologi
 
+
+## 🌱 Di Luar Teknologi
 Di luar teknologi, saya menikmati 🏀 basket, 🎮 gaming, 📖 membaca, dan 💡 eksplorasi kreatif.
+
+
 
 ## 💭 Filosofi Pribadi
 
