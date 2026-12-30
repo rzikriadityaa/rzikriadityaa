@@ -1,170 +1,102 @@
-<!-- ========================================= -->
-<!--             CONTRIBUTION GRAPH            -->
-<!-- ========================================= -->
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/zikssu/zikssu/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/zikssu/zikssu/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img
-    alt="Pacman contribution graph"
-    src="https://raw.githubusercontent.com/zikssu/zikssu/pacman-output/pacman-contribution-graph.svg?game=pacman"
-    width="100%">
-</picture>
-
-<!-- ========================================= -->
-<!--                HEADER BANNER              -->
-<!-- ========================================= -->
+<!-- Header banner -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F2937&height=220&section=header&text=Raja%20Zikri%20Aditya%20Abdullah&fontSize=38&fontColor=E6EDF3&fontAlignY=38&animation=fadeIn"
+  src="./assets/branding/header.svg"
   width="100%"
-  alt="Raja Zikri Aditya Abdullah">
-
-<h3 align="center">AI Enthusiast & Technology Explorer</h3>
+  alt="Raja Zikri Aditya Abdullah — AI Enthusiast and Technology Explorer">
 
 <p align="center">
-  <i>Exploring Artificial Intelligence, Generative AI, and Emerging Technologies.</i>
+  <img src="./assets/branding/badge-focus.svg" alt="Focus: Artificial Intelligence" height="32">
+  &nbsp;
+  <img src="./assets/branding/badge-status.svg" alt="Status: Student and Learner" height="32">
 </p>
 
 <p align="center">
-  <img
-    src="https://img.shields.io/badge/🎯%20FOCUS-Artificial%20Intelligence-58A6FF?style=for-the-badge"
-    alt="Focus: Artificial Intelligence">
-  <img
-    src="https://img.shields.io/badge/💼%20STATUS-Student%20%2F%20Learner-A5D6FF?style=for-the-badge"
-    alt="Status: Student and Learner">
+  <strong>English</strong> · <a href="./README.id.md">Bahasa Indonesia</a>
 </p>
 
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/rzikriadityaa/rzikriadityaa/pacman-output/pacman-contribution-graph-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/rzikriadityaa/rzikriadityaa/pacman-output/pacman-contribution-graph.svg">
+    <img
+      src="https://raw.githubusercontent.com/rzikriadityaa/rzikriadityaa/pacman-output/pacman-contribution-graph.svg"
+      alt="Pac-Man contribution graph"
+      width="100%">
+  </picture>
+</p>
 
-
-<!-- ========================================= -->
-<!--                  ABOUT ME                 -->
-<!-- ========================================= -->
 ## 👤 About Me
+
 I'm a **Vocational High School Student** majoring in **Computer Network and Telecommunication Engineering**, with a strong interest in **Artificial Intelligence (AI)** and emerging technologies.
 
-I'm curious about how AI works, how people can interact with it effectively, and how technology can transform ideas into practical solutions.
+I'm curious about how AI works, how people can interact with it effectively, and how technology can turn ideas into practical solutions. As a learner, I believe progress comes from **curiosity, experimentation, and continuous improvement**.
 
-Currently, I'm exploring AI platforms, learning the fundamentals of Prompt Engineering, and expanding my understanding of programming and technology.
+## 🌐 Connect
 
-As a learner, I believe in developing knowledge through curiosity, experimentation, and continuous improvement.
-
-
-
-<!-- ========================================= -->
-<!--                 SOCIAL MEDIA              -->
-<!-- ========================================= -->
-## 🌐 Social Media
-You can find me across different social media platforms where I connect with others, share experiences, and explore various interests.
-
-<p align="center">
-  <a href="https://instagram.com/rajazikriadityaabdullah_" target="_blank">
-    <img src="./assets/logo/social-media/foto_logo_social_media_Instagram.png" alt="Instagram" height="60">
+<p>
+  <a href="https://instagram.com/rajazikriadityaabdullah_" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/logo/social-media/instagram.webp" alt="Instagram" height="60" width="60" loading="lazy">
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://threads.com/rajazikriadityaabdullah_" target="_blank">
-    <img src="./assets/logo/social-media/foto_logo_social_media_Threads.png" alt="Threads" height="60">
+  <a href="https://threads.com/rajazikriadityaabdullah_" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/logo/social-media/threads.webp" alt="Threads" height="60" width="60" loading="lazy">
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://discord.com/users/1549013982617018378" target="_blank">
-    <img src="./assets/logo/social-media/foto_logo_social_media_Discord.png" alt="Discord" height="60">
+  <a href="https://discord.com/users/1549013982617018378" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/logo/social-media/discord.webp" alt="Discord" height="60" width="60" loading="lazy">
   </a>
 </p>
 
+## 🎯 Focus & Learning
 
+I'm building my foundations through curiosity and hands-on exploration.
 
-<!-- ========================================= -->
-<!--              AREAS OF INTEREST            -->
-<!-- ========================================= -->
-## 🤖 Areas of Interest
-My interests revolve around several areas of technology:
-| Field | Interest |
+| Area | What I'm exploring |
 |---|---|
-| 🤖 Artificial Intelligence | Exploring AI capabilities, concepts, and practical applications. |
-| ✨ Generative AI | Understanding generative models and their potential uses. |
-| 📝 Prompt Engineering | Learning to create clear, contextual, and goal-oriented instructions for AI. |
-| 💻 AI-Assisted Development | Exploring how AI can support development and problem-solving. |
-| 🌐 Web Development | Exploring websites and digital platforms. |
-| 🔎 Emerging Technologies | Discovering new tools, ideas, and technological innovations. |
+| 🤖 Artificial Intelligence | Fundamentals, concepts, and practical applications of AI. |
+| ✨ Generative AI | Generative models, Large Language Models (LLMs), and their potential uses. |
+| 📝 Prompt Engineering | Clear, contextual, goal-oriented instructions and iterative refinement. |
+| 💻 AI-Assisted Development | Using AI to support coding, learning, and problem-solving. |
+| 🌐 Web Development | Websites, digital platforms, and programming fundamentals. |
+| 🔎 Emerging Technologies | New tools, ideas, and technological innovations. |
 
----
+## 🧪 Experiments
 
-<!-- ========================================= -->
-<!--              EXPERIMENTS & PROJECTS       -->
-<!-- ========================================= -->
-## 🧪 Experiments & Projects
-### ✨ Prompt Engineering Experiments
-I'm beginning to explore Prompt Engineering through simple experiments and practical interactions with AI.
+I'm starting to explore Prompt Engineering through simple experiments and practical interactions with AI:
 
-Some activities I've tried include:
-- Writing instructions with specific contexts and objectives.
+- Writing instructions with a clear context and objective.
 - Using role-based instructions to guide AI responses.
-- Refining prompts when generated results do not meet expectations.
-- Exploring different ways to communicate tasks and requirements to AI.
+- Refining prompts when the results do not meet expectations.
+- Comparing different ways to communicate tasks and requirements.
 
-These experiments are part of my early learning process. I'm still developing a more structured understanding of prompting techniques and how to apply them effectively.
+These experiments are part of my early learning process. I'm gradually developing a more structured understanding of prompting techniques and how to apply them effectively.
 
-
-
-<!-- ========================================= -->
-<!--              AI PLATFORMS                 -->
-<!-- ========================================= -->
 ## 🛠️ AI Platforms Explored
+
 I enjoy exploring different AI platforms and discovering how their capabilities can support learning, creativity, and everyday problem-solving.
 
-<p align="center">
-  <a href="https://openai.com/">
-    <img
-      src="./assets/logo/ai/foto_logo_ai_OpenAI.png"
-      alt="OpenAI"
-      height="60">
+<p>
+  <a href="https://openai.com/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/logo/ai/openai.webp" alt="OpenAI" height="60" width="60" loading="lazy">
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://gemini.google.com/">
-    <img
-      src="./assets/logo/ai/foto_logo_ai_Google-Gemini.png"
-      alt="Google Gemini"
-      height="60">
+  <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/logo/ai/google-gemini.webp" alt="Google Gemini" height="60" width="60" loading="lazy">
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://claude.ai/">
-    <img
-      src="./assets/logo/ai/foto_logo_ai_Claude.png"
-      alt="Claude"
-      height="60">
+  <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/logo/ai/claude.webp" alt="Claude" height="60" width="60" loading="lazy">
   </a>
 </p>
 
-
-
-<!-- ========================================= -->
-<!--              CURRENTLY EXPLORING          -->
-<!-- ========================================= -->
-## 📚 Currently Exploring
-I'm gradually developing my understanding of:
-- Artificial Intelligence Fundamentals
-- Generative AI
-- Basic Prompt Engineering
-- Large Language Models (LLMs)
-- Effective AI Communication
-- AI-Assisted Coding
-- Web Development Fundamentals
-- Programming Fundamentals
-
-
-
-<!-- ========================================= -->
-<!--               MY LEARNING APPROACH        -->
-<!-- ========================================= -->
 ## 🧭 My Learning Approach
-I believe that understanding technology requires **curiosity, experimentation, and consistency**.
 
-For me, learning is not just about gaining knowledge. It's about exploring possibilities, understanding how things work, testing ideas, and gradually turning knowledge into practical experience.
+I believe that understanding technology requires **curiosity, experimentation, and consistency**. Learning is not only about gaining knowledge, but also about exploring possibilities, testing ideas, and turning understanding into practical experience.
 
-### 🔄 The Learning Cycle
-My learning process follows a continuous cycle:
 ```mermaid
 flowchart TD
     A(["💡 CURIOSITY<br/>Ask questions and discover ideas"])
@@ -196,74 +128,38 @@ flowchart TD
     class F improve
 ```
 
-### 🎯 What Each Stage Means
-| Stage | Description |
-|---|---|
-| 💡 **Curiosity** | Developing questions, discovering interests, and finding new things to explore. |
-| 🔍 **Explore** | Exploring technologies, tools, and possibilities to understand what they can offer. |
-| 📚 **Learn** | Studying concepts, understanding fundamentals, and building a stronger knowledge foundation. |
-| 🧪 **Experiment** | Trying ideas, testing different approaches, and learning from the results. |
-| 🛠️ **Build** | Applying acquired knowledge to create projects and practical solutions. |
-| 🔄 **Improve** | Evaluating results, identifying weaknesses, and finding ways to improve. |
-
-### ♻️ A Continuous Process
-These stages are interconnected rather than isolated steps. Every experiment can lead to new questions, every project can reveal something new to learn, and every improvement can create new opportunities to explore.
-
-I believe that **progress comes from staying curious, learning consistently, and being willing to experiment**.
+These stages are interconnected, not isolated. Every experiment can lead to a new question, every project can reveal something new to learn, and every improvement can open another opportunity to explore.
 
 > **"Stay Curious. Explore Possibilities. Turn Knowledge into Experience."**
 
-
-
-<!-- ========================================= -->
-<!--                  FUTURE GOALS             -->
-<!-- ========================================= -->
 ## 🎯 Future Goals
-I'm looking forward to expanding my knowledge, strengthening my technical foundations, and gaining practical experience.
 
-My long-term aspirations include:
-- **AI Engineer**: Developing the knowledge and skills needed to build and implement practical AI solutions.
-- **Freelancer**: Working independently on digital projects and creating useful technology-based solutions.
-- **Content Creator**: Sharing knowledge, learning experiences, and insights about technology.
+My long-term aspirations are to grow through continuous learning and hands-on experience:
 
-These are long-term goals that I hope to achieve through continuous learning, experimentation, and hands-on experience.
+- **AI Engineer** — build and implement practical AI solutions.
+- **Freelancer** — work independently on useful, technology-based projects.
+- **Content Creator** — share knowledge, learning experiences, and technology insights.
 
-
-
-<!-- ========================================= -->
-<!--               BEYOND TECHNOLOGY           -->
-<!-- ========================================= -->
 ## 🌱 Beyond Technology
-Outside the technology field, I also enjoy exploring different interests:
-- 🏀 Basketball
-- 🎮 Gaming
-- 📖 Reading
-- 💡 Creative Exploration
 
+Outside technology, I enjoy 🏀 basketball, 🎮 gaming, 📖 reading, and 💡 creative exploration.
 
-
-<!-- ========================================= -->
-<!--              PERSONAL PHILOSOPHY          -->
-<!-- ========================================= -->
 ## 💭 Personal Philosophy
+
 > **"Explore, Learn, Build, and Innovate."**
 
 Every discovery is an opportunity to learn. Every experiment is a chance to improve. Every idea has the potential to become something useful.
 
-
-
-<!-- ========================================= -->
-<!--                    FOOTER                 -->
-<!-- ========================================= -->
-<div align="center">
-
-### 🌟 AI Enthusiast & Technology Explorer
-
-*Keep Exploring. Keep Learning. Keep Building.*
-
-</div>
-
+<!-- Footer banner -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F2937&height=130&section=footer"
+  src="./assets/branding/footer.svg"
   width="100%"
-  alt="Footer banner">
+  alt="Keep Exploring. Keep Learning. Keep Building.">
+
+<p align="center">
+  <sub>
+    Original text and banner artwork are licensed under
+    <a href="./LICENSE">CC BY 4.0</a>; code is licensed under
+    <a href="./LICENSE-MIT">MIT</a>. Third-party names and logos belong to their respective owners.
+  </sub>
+</p>
