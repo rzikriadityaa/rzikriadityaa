@@ -21,8 +21,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-58A6FF?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence">
-  <img src="https://img.shields.io/badge/Status-Student%20%2F%20Learner-A5D6FF?style=for-the-badge&logo=bookstack&logoColor=black" alt="Student and Learner">
+  <img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-58A6FF?style=for-the-badge" alt="Focus: Artificial Intelligence">
+  <img src="https://img.shields.io/badge/STATUS-Student%20%2F%20Learner-A5D6FF?style=for-the-badge" alt="Status: Student and Learner">
 </p>
 
 ---
@@ -31,11 +31,11 @@
 
 I'm a **Vocational High School Student** majoring in **Computer Network and Telecommunication Engineering**, with a strong interest in **Artificial Intelligence (AI)** and emerging technologies.
 
-I'm particularly curious about how AI works, how people can interact with it effectively, and how it can help solve problems, enhance creativity, and turn ideas into practical solutions.
+I'm curious about how AI works, how people can interact with it effectively, and how technology can transform ideas into practical solutions.
 
-Currently, I'm exploring different AI platforms, learning the fundamentals of Prompt Engineering, and expanding my understanding of technology.
+Currently, I'm exploring AI platforms, learning the fundamentals of Prompt Engineering, and expanding my understanding of programming and technology.
 
-I'm still at the beginning of my learning journey, focusing on building a solid foundation through exploration, experimentation, and continuous learning.
+As a learner, I believe in developing knowledge through curiosity, experimentation, and continuous improvement.
 
 ---
 
@@ -79,19 +79,23 @@ This project was part of my exploration of AI-assisted development and introduce
 
 ## 🛠️ AI Platforms Explored
 
-AI platforms I've used and explored:
+I enjoy exploring different AI platforms and discovering
+how their capabilities can support learning, creativity,
+and everyday problem-solving.
 
-<p align="left">
-  <img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="OpenAI" height="28">
+<p align="center">
+  <a href="https://openai.com/" target="_blank">
+    <img src="./assets/logo/ai/foto_logo_ai_OpenAI.png" alt="OpenAI" height="50">
+  </a>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75FF" alt="Google Gemini" height="28">
+  <a href="https://gemini.google.com/" target="_blank">
+    <img src="./assets/logo/ai/foto_logo_ai_Google-Gemini.png" alt="Google Gemini" height="50">
+  </a>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" height="28">
+  <a href="https://claude.ai/" target="_blank">
+    <img src="./assets/logo/ai/foto_logo_ai_Claude.png" alt="Claude" height="50">
+  </a>
 </p>
-
-- ChatGPT
-- Google Gemini
-- Claude
 
 ---
 
@@ -110,46 +114,88 @@ I'm gradually developing my understanding of:
 
 ---
 
+<!-- ========================================= -->
+<!--               MY LEARNING APPROACH        -->
+<!-- ========================================= -->
+
 ## 🧭 My Learning Approach
 
-I believe that understanding technology requires curiosity, experimentation, and consistency.
+I believe that understanding technology requires **curiosity, experimentation, and consistency**.
 
-My learning process:
+For me, learning is not just about gaining knowledge. It's about exploring possibilities, understanding how things work, testing ideas, and gradually turning knowledge into practical experience.
 
-```text
-       CURIOSITY
-           │
-           ▼
-       EXPLORE
-           │
-           ▼
-         LEARN
-           │
-           ▼
-      EXPERIMENT
-           │
-           ▼
-         BUILD
-           │
-           ▼
-        IMPROVE
+### 🔄 The Learning Cycle
+
+My learning process follows a continuous cycle:
+
+```mermaid
+flowchart TB
+    A(["💡 CURIOSITY<br/>Ask questions and discover ideas"])
+
+    B["🔍 EXPLORE<br/>Discover technologies and possibilities"]
+
+    C["📚 LEARN<br/>Understand concepts and build knowledge"]
+
+    D["🧪 EXPERIMENT<br/>Test ideas and learn through practice"]
+
+    E["🛠️ BUILD<br/>Apply knowledge to practical projects"]
+
+    F["🔄 IMPROVE<br/>Reflect, refine, and identify opportunities"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> A
+
+    classDef curiosity fill:#253B59,stroke:#58A6FF,color:#FFFFFF
+    classDef explore fill:#263F50,stroke:#56B6C2,color:#FFFFFF
+    classDef learn fill:#303B55,stroke:#8B9EFF,color:#FFFFFF
+    classDef experiment fill:#493B2B,stroke:#E3A64B,color:#FFFFFF
+    classDef build fill:#284638,stroke:#56C596,color:#FFFFFF
+    classDef improve fill:#443653,stroke:#B58BE8,color:#FFFFFF
+
+    class A curiosity
+    class B explore
+    class C learn
+    class D experiment
+    class E build
+    class F improve
 ```
 
-I aim to understand concepts before applying them, learn from experimentation, and gradually turn knowledge into practical experience.
+### 🎯 What Each Stage Means
+
+| Stage | Description |
+|---|---|
+| 💡 **Curiosity** | Developing questions, discovering interests, and finding new things to explore. |
+| 🔍 **Explore** | Exploring technologies, tools, and possibilities to understand what they can offer. |
+| 📚 **Learn** | Studying concepts, understanding fundamentals, and building a stronger knowledge foundation. |
+| 🧪 **Experiment** | Trying ideas, testing different approaches, and learning from the results. |
+| 🛠️ **Build** | Applying acquired knowledge to create projects and practical solutions. |
+| 🔄 **Improve** | Evaluating results, identifying weaknesses, and finding ways to improve. |
+
+### ♻️ A Continuous Process
+
+These stages are interconnected rather than isolated steps. Every experiment can lead to new questions, every project can reveal something new to learn, and every improvement can create new opportunities to explore.
+
+I believe that **progress comes from staying curious, learning consistently, and being willing to experiment**.
+
+> **"Stay Curious. Explore Possibilities. Turn Knowledge into Experience."**
 
 ---
 
 ## 🎯 Future Goals
 
-I'm looking forward to expanding my knowledge, improving my technical abilities, and gaining more practical experience.
+I'm looking forward to expanding my knowledge, strengthening my technical foundations, and gaining practical experience.
 
 My long-term aspirations include:
 
-- **AI Engineer**: Learning how to develop and implement practical AI solutions.
-- **Freelancer**: Working independently on digital projects and providing useful technology solutions.
+- **AI Engineer**: Developing the knowledge and skills needed to build and implement practical AI solutions.
+- **Freelancer**: Working independently on digital projects and creating useful technology-based solutions.
 - **Content Creator**: Sharing knowledge, learning experiences, and insights about technology.
 
-These are long-term aspirations that I hope to pursue through continuous learning, experimentation, and hands-on projects.
+These are long-term goals that I hope to achieve through continuous learning, experimentation, and hands-on experience.
 
 ---
 
