@@ -30,13 +30,12 @@
 </p>
 
 ## 👤 About Me
-
 I'm a **Vocational High School Student** majoring in **Computer Network and Telecommunication Engineering**, with a strong interest in **Artificial Intelligence (AI)** and emerging technologies.
 
 I'm curious about how AI works, how people can interact with it effectively, and how technology can turn ideas into practical solutions. As a learner, I believe progress comes from **curiosity, experimentation, and continuous improvement**.
 
 ## 🌐 Connect
-
+You can find me across different social media platforms where I connect with others, share experiences, and explore various interests.
 <p align="center">
   <a href="https://instagram.com/rajazikriadityaabdullah_" target="_blank" rel="noopener noreferrer">
     <img src="./assets/logo/social-media/instagram.webp" alt="Instagram" height="60" width="60" loading="lazy">
@@ -51,8 +50,9 @@ I'm curious about how AI works, how people can interact with it effectively, and
   </a>
 </p>
 
-## 🎯 Focus & Learning
 
+
+## 🎯 Focus & Learning
 I'm building my foundations through curiosity and hands-on exploration.
 
 | Area | What I'm exploring |
@@ -64,10 +64,10 @@ I'm building my foundations through curiosity and hands-on exploration.
 | 🌐 Web Development | Websites, digital platforms, and programming fundamentals. |
 | 🔎 Emerging Technologies | New tools, ideas, and technological innovations. |
 
+
+
 ## 🧪 Experiments
-
 I'm starting to explore Prompt Engineering through simple experiments and practical interactions with AI:
-
 - Writing instructions with a clear context and objective.
 - Using role-based instructions to guide AI responses.
 - Refining prompts when the results do not meet expectations.
@@ -75,8 +75,9 @@ I'm starting to explore Prompt Engineering through simple experiments and practi
 
 These experiments are part of my early learning process. I'm gradually developing a more structured understanding of prompting techniques and how to apply them effectively.
 
-## 🛠️ AI Platforms Explored
 
+
+## 🛠️ AI Platforms Explored
 I enjoy exploring different AI platforms and discovering how their capabilities can support learning, creativity, and everyday problem-solving.
 
 <p align="center">
@@ -93,8 +94,9 @@ I enjoy exploring different AI platforms and discovering how their capabilities 
   </a>
 </p>
 
-## 🧭 My Learning Approach
 
+
+## 🧭 My Learning Approach
 I believe that understanding technology requires **curiosity, experimentation, and consistency**. Learning is not only about gaining knowledge, but also about exploring possibilities, testing ideas, and turning understanding into practical experience.
 
 ```mermaid
@@ -132,16 +134,17 @@ These stages are interconnected, not isolated. Every experiment can lead to a ne
 
 > **"Stay Curious. Explore Possibilities. Turn Knowledge into Experience."**
 
+
+
 ## 🎯 Future Goals
-
 My long-term aspirations are to grow through continuous learning and hands-on experience:
-
 - **AI Engineer** — build and implement practical AI solutions.
 - **Freelancer** — work independently on useful, technology-based projects.
 - **Content Creator** — share knowledge, learning experiences, and technology insights.
 
-## 🌱 Beyond Technology
 
+
+## 🌱 Beyond Technology
 Outside technology, I enjoy 🏀 basketball, 🎮 gaming, 📖 reading, and 💡 creative exploration.
 
 ## 💭 Personal Philosophy
