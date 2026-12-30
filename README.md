@@ -120,32 +120,6 @@ Rather than simply using existing tools, I want to understand their capabilities
 ---
 
 <!-- ========================================= -->
-<!--               WHAT I'M BUILDING           -->
-<!-- ========================================= -->
-
-## 🚀 What I'm Building
-
-I enjoy experimenting with technology and developing personal projects to improve my practical understanding.
-
-### 🤖 Custom Discord Bot
-
-One of my previous projects was a custom Discord Bot developed with assistance from Artificial Intelligence.
-
-This project was part of my exploration of AI-assisted development and practical technology applications.
-
-### 🌐 Future Exploration
-
-I'm also interested in developing:
-
-- Websites and digital platforms.
-- Practical applications supported by AI.
-- Personal tools and digital solutions.
-
-My goal is to gradually improve my development skills through experimentation and hands-on projects.
-
----
-
-<!-- ========================================= -->
 <!--               CURRENTLY LEARNING          -->
 <!-- ========================================= -->
 
