@@ -1,4 +1,4 @@
- <!-- ========================================= -->
+<!-- ========================================= -->
 <!--             CONTRIBUTION GRAPH            -->
 <!-- ========================================= -->
 
@@ -17,7 +17,7 @@
 <h3 align="center">AI Enthusiast & Technology Explorer</h3>
 
 <p align="center">
-  <i>Exploring Artificial Intelligence, Prompt Engineering, and Web Development.</i>
+  <i>Exploring Artificial Intelligence, Generative AI, and Emerging Technologies.</i>
 </p>
 
 <p align="center">
@@ -27,142 +27,135 @@
 
 ---
 
-<!-- ========================================= -->
-<!--                  ABOUT ME                 -->
-<!-- ========================================= -->
-
 ## 👤 About Me
 
 I'm a **Vocational High School Student** majoring in **Computer Network and Telecommunication Engineering**, with a strong interest in **Artificial Intelligence (AI)** and emerging technologies.
 
-I'm particularly curious about how AI can help people solve problems, enhance creativity, and transform ideas into practical solutions.
+I'm particularly curious about how AI works, how people can interact with it effectively, and how it can help solve problems, enhance creativity, and turn ideas into practical solutions.
 
-My current interests include:
+Currently, I'm exploring different AI platforms, learning the fundamentals of Prompt Engineering, and expanding my understanding of technology.
 
-- Artificial Intelligence and Generative AI
-- Prompt Engineering and structured AI instructions
-- AI-assisted development and experimentation
-- Web Development and digital platforms
-
-I enjoy exploring new technologies, experimenting with AI tools, and continuously improving my understanding of how technology works.
+I'm still at the beginning of my learning journey, focusing on building a solid foundation through exploration, experimentation, and continuous learning.
 
 ---
-
-<!-- ========================================= -->
-<!--              AREAS OF INTEREST            -->
-<!-- ========================================= -->
 
 ## 🤖 Areas of Interest
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 Artificial Intelligence</h3>
-      Exploring AI capabilities and understanding how intelligent technologies can support problem-solving and creativity.
-    </td>
-    <td width="50%" valign="top">
-      <h3>✨ Prompt Engineering</h3>
-      Learning how to structure instructions and communicate effectively with AI to produce relevant and useful outputs.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 Generative AI</h3>
-      Exploring generative models and their potential applications in everyday tasks and digital projects.
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 AI-Assisted Development</h3>
-      Experimenting with AI as a development assistant to turn ideas into practical projects.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Web Development</h3>
-      Exploring the development of websites and digital platforms while building programming fundamentals.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔍 Technology Exploration</h3>
-      Discovering new tools, technologies, and opportunities to expand my technical knowledge.
-    </td>
-  </tr>
-</table>
+My interests revolve around several areas of technology:
+
+| Field | Interest |
+|---|---|
+| Artificial Intelligence | Exploring AI capabilities, concepts, and practical applications. |
+| Generative AI | Understanding generative models and their potential uses. |
+| Prompt Engineering | Learning to create clear, contextual, and goal-oriented instructions for AI. |
+| AI-Assisted Development | Exploring how AI can support development and problem-solving. |
+| Web Development | Exploring websites and digital platforms. |
+| Emerging Technologies | Discovering new tools, ideas, and technological innovations. |
 
 ---
 
-<!-- ========================================= -->
-<!--                 MY APPROACH               -->
-<!-- ========================================= -->
+## 🧪 Experiments & Projects
 
-## 🧩 My Approach
+### ✨ Prompt Engineering Experiments
 
-I believe meaningful technological progress comes from curiosity, experimentation, and continuous learning.
+I'm beginning to explore Prompt Engineering through simple experiments and practical interactions with AI.
 
-My approach:
+Some activities I've tried include:
+
+- Writing instructions with specific contexts and objectives.
+- Using role-based instructions to guide AI responses.
+- Refining prompts when generated results do not meet expectations.
+- Exploring different ways to communicate tasks and requirements to AI.
+
+These experiments are part of my early learning process. I'm still developing a more structured understanding of prompting techniques and how to apply them effectively.
+
+### 🤖 Custom Discord Bot
+
+I've previously worked on a custom Discord Bot with assistance from Artificial Intelligence.
+
+This project was part of my exploration of AI-assisted development and introduced me to the process of turning an idea into a practical digital project.
+
+---
+
+## 🛠️ AI Platforms Explored
+
+AI platforms I've used and explored:
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="OpenAI" height="28">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75FF" alt="Google Gemini" height="28">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" height="28">
+</p>
+
+- ChatGPT
+- Google Gemini
+- Claude
+
+---
+
+## 📚 Currently Exploring
+
+I'm gradually developing my understanding of:
+
+- Artificial Intelligence Fundamentals
+- Generative AI
+- Basic Prompt Engineering
+- Large Language Models (LLMs)
+- Effective AI Communication
+- AI-Assisted Coding
+- Web Development Fundamentals
+- Programming Fundamentals
+
+---
+
+## 🧭 My Learning Approach
+
+I believe that understanding technology requires curiosity, experimentation, and consistency.
+
+My learning process:
 
 ```text
        CURIOSITY
            │
            ▼
-   EXPLORE TECHNOLOGY
+       EXPLORE
            │
            ▼
-  UNDERSTAND & EXPERIMENT
+         LEARN
            │
            ▼
-     APPLY KNOWLEDGE
+      EXPERIMENT
            │
            ▼
-  BUILD PRACTICAL SOLUTIONS
+         BUILD
+           │
+           ▼
+        IMPROVE
 ```
 
-Rather than simply using existing tools, I want to understand their capabilities, explore their possibilities, and discover how they can be applied to real-world problems.
+I aim to understand concepts before applying them, learn from experimentation, and gradually turn knowledge into practical experience.
 
 ---
-
-<!-- ========================================= -->
-<!--               CURRENTLY LEARNING          -->
-<!-- ========================================= -->
-
-## 📚 Currently Learning
-
-| Area | Learning Focus |
-|---|---|
-| 🤖 Artificial Intelligence | Generative AI |
-| ✨ Prompt Engineering | Structured prompting and AI instructions |
-| 🧠 AI Technology | Large Language Models (LLMs) |
-| 💻 Development | AI-assisted coding |
-| 🌐 Web | Web Development |
-| 🐍 Programming | Programming Fundamentals |
-
-I'm continuously exploring these areas while building a stronger foundation in technology and development.
-
----
-
-<!-- ========================================= -->
-<!--                 FUTURE GOALS              -->
-<!-- ========================================= -->
 
 ## 🎯 Future Goals
 
-I'm working toward developing my knowledge, practical experience, and professional capabilities in technology.
+I'm looking forward to expanding my knowledge, improving my technical abilities, and gaining more practical experience.
 
 My long-term aspirations include:
 
-- **AI Engineer**: Developing deeper technical knowledge and building practical solutions involving Artificial Intelligence.
+- **AI Engineer**: Learning how to develop and implement practical AI solutions.
 - **Freelancer**: Working independently on digital projects and providing useful technology solutions.
 - **Content Creator**: Sharing knowledge, learning experiences, and insights about technology.
 
-I believe these goals can develop through consistent learning, experimentation, and real-world project experience.
+These are long-term aspirations that I hope to pursue through continuous learning, experimentation, and hands-on projects.
 
 ---
 
-<!-- ========================================= -->
-<!--              BEYOND TECHNOLOGY            -->
-<!-- ========================================= -->
-
 ## 🌱 Beyond Technology
 
-Outside the technology field, I also enjoy exploring different interests.
+Outside the technology field, I also enjoy exploring different interests:
 
 - 🏀 Basketball
 - 🎮 Gaming
@@ -170,10 +163,6 @@ Outside the technology field, I also enjoy exploring different interests.
 - 💡 Creative Exploration
 
 ---
-
-<!-- ========================================= -->
-<!--              PERSONAL PHILOSOPHY          -->
-<!-- ========================================= -->
 
 ## 💭 Personal Philosophy
 
@@ -183,16 +172,16 @@ Every discovery is an opportunity to learn. Every experiment is a chance to impr
 
 ---
 
-<!-- ========================================= -->
-<!--                    FOOTER                 -->
-<!-- ========================================= -->
-
 <div align="center">
 
 ### 🌟 AI Enthusiast & Technology Explorer
 
-**Keep Exploring. Keep Learning. Keep Building.**
+*Keep Exploring. Keep Learning. Keep Building.*
 
 </div>
+
+<!-- ========================================= -->
+<!--                    FOOTER                 -->
+<!-- ========================================= -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F2937&height=130&section=footer" width="100%">
