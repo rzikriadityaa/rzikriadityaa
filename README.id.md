@@ -36,7 +36,7 @@ Saya penasaran tentang cara kerja AI, bagaimana orang dapat berinteraksi dengann
 
 
 
-## 🌐 Terhubung
+## 🌐 Media Sosial
 Anda dapat menemukan saya di berbagai platform media sosial, tempat saya berinteraksi dengan orang lain, berbagi pengalaman, serta mengeksplorasi beragam minat.
 
 <p align="center">
