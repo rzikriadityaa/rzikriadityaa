@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <strong>Bahasa Indonesia</strong>
+  <a href="./README.md">English</a> | <strong>Bahasa Indonesia</strong>
 </p>
 
 <p align="center">
