@@ -9,29 +9,71 @@
     </linearGradient>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.02"/>
-      <stop offset="0.5" stop-color="#BFBFBF" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#BFBFBF" stop-opacity="0.2"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFFFFF"/>
       <stop offset="1" stop-color="#8C8C8C"/>
     </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glare" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
     </pattern>
+    <filter id="soften" filterUnits="userSpaceOnUse" x="-100" y="-100" width="1400" height="420">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <filter id="panelShadow" x="-10%" y="-30%" width="120%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
     <clipPath id="frame">
       <rect width="1200" height="220" rx="18"/>
+    </clipPath>
+    <clipPath id="panelClip">
+      <rect x="40" y="24" width="1120" height="172" rx="24"/>
     </clipPath>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1200" height="220" fill="url(#background)"/>
     <rect width="1200" height="220" fill="url(#grid)"/>
-    <circle cx="1060" cy="28" r="150" fill="#FFFFFF" opacity="0.07"/>
-    <circle cx="140" cy="200" r="120" fill="#BFBFBF" opacity="0.06"/>
+    <g filter="url(#soften)">
+      <circle cx="1040" cy="10" r="130" fill="#FFFFFF" fill-opacity="0.18"/>
+      <circle cx="160" cy="220" r="120" fill="#BFBFBF" fill-opacity="0.14"/>
+      <circle cx="660" cy="210" r="90" fill="#FFFFFF" fill-opacity="0.08"/>
+    </g>
     <path d="M0 184C200 142 320 224 540 188C760 152 930 210 1200 158V220H0Z" fill="url(#wave)"/>
-    <rect x="70" y="54" width="64" height="4" rx="2" fill="url(#accent)"/>
-    <text x="70" y="106" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">Raja Zikri Aditya Abdullah</text>
-    <text x="70" y="145" fill="#D9D9D9" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2">AI ENTHUSIAST &amp; TECHNOLOGY EXPLORER</text>
-    <text x="70" y="175" fill="#9E9E9E" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="14">Exploring Artificial Intelligence, Generative AI, and Emerging Technologies.</text>
+    <g opacity="0.6">
+      <circle cx="1020" cy="66" r="46" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.24"/>
+      <circle cx="1020" cy="66" r="26" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.2"/>
+    </g>
+    <g filter="url(#panelShadow)">
+      <rect x="40" y="24" width="1120" height="172" rx="24" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
+    </g>
+    <g clip-path="url(#panelClip)">
+      <path d="M40 24H640L430 196H40Z" fill="url(#glare)"/>
+      <rect x="40" y="24" width="1120" height="1.5" fill="#FFFFFF" fill-opacity="0.18"/>
+    </g>
+    <rect x="64" y="24" width="520" height="1.5" rx="0.75" fill="url(#shine)"/>
+    <rect x="76" y="58" width="64" height="4" rx="2" fill="url(#accent)"/>
+    <text x="76" y="108" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">Raja Zikri Aditya Abdullah</text>
+    <text x="76" y="146" fill="#D9D9D9" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2">AI ENTHUSIAST &amp; TECHNOLOGY EXPLORER</text>
+    <text x="76" y="176" fill="#A6A6A6" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="14">Exploring Artificial Intelligence, Generative AI, and Emerging Technologies.</text>
   </g>
 </svg>
