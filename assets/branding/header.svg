@@ -3,17 +3,21 @@
   <desc id="desc">AI Enthusiast and Technology Explorer. Exploring Artificial Intelligence, Generative AI, and Emerging Technologies.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0D1117"/>
-      <stop offset="0.5" stop-color="#161B22"/>
-      <stop offset="1" stop-color="#1F2937"/>
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="0.5" stop-color="#161616"/>
+      <stop offset="1" stop-color="#2B2B2B"/>
     </linearGradient>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58A6FF" stop-opacity="0.02"/>
-      <stop offset="0.5" stop-color="#58A6FF" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#A5D6FF" stop-opacity="0.04"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="0.5" stop-color="#BFBFBF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#8C8C8C"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
     </pattern>
     <clipPath id="frame">
       <rect width="1200" height="220" rx="18"/>
@@ -22,12 +26,12 @@
   <g clip-path="url(#frame)">
     <rect width="1200" height="220" fill="url(#background)"/>
     <rect width="1200" height="220" fill="url(#grid)"/>
-    <circle cx="1060" cy="28" r="150" fill="#58A6FF" opacity="0.08"/>
-    <circle cx="140" cy="200" r="120" fill="#A5D6FF" opacity="0.06"/>
+    <circle cx="1060" cy="28" r="150" fill="#FFFFFF" opacity="0.07"/>
+    <circle cx="140" cy="200" r="120" fill="#BFBFBF" opacity="0.06"/>
     <path d="M0 184C200 142 320 224 540 188C760 152 930 210 1200 158V220H0Z" fill="url(#wave)"/>
-    <rect x="70" y="54" width="64" height="4" rx="2" fill="#58A6FF"/>
-    <text x="70" y="106" fill="#E6EDF3" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">Raja Zikri Aditya Abdullah</text>
-    <text x="70" y="145" fill="#A5D6FF" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2">AI ENTHUSIAST &amp; TECHNOLOGY EXPLORER</text>
-    <text x="70" y="175" fill="#8B949E" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="14">Exploring Artificial Intelligence, Generative AI, and Emerging Technologies.</text>
+    <rect x="70" y="54" width="64" height="4" rx="2" fill="url(#accent)"/>
+    <text x="70" y="106" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">Raja Zikri Aditya Abdullah</text>
+    <text x="70" y="145" fill="#D9D9D9" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2">AI ENTHUSIAST &amp; TECHNOLOGY EXPLORER</text>
+    <text x="70" y="175" fill="#9E9E9E" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="14">Exploring Artificial Intelligence, Generative AI, and Emerging Technologies.</text>
   </g>
 </svg>

@@ -113,12 +113,12 @@ flowchart TD
     E --> F
     F --> A
 
-    classDef curiosity fill:#253B59,stroke:#58A6FF,color:#FFFFFF
-    classDef explore fill:#263F50,stroke:#56B6C2,color:#FFFFFF
-    classDef learn fill:#303B55,stroke:#8B9EFF,color:#FFFFFF
-    classDef experiment fill:#493B2B,stroke:#E3A64B,color:#FFFFFF
-    classDef build fill:#284638,stroke:#56C596,color:#FFFFFF
-    classDef improve fill:#443653,stroke:#B58BE8,color:#FFFFFF
+    classDef curiosity fill:#1A1A1A,stroke:#FFFFFF,color:#FFFFFF
+    classDef explore fill:#262626,stroke:#D9D9D9,color:#FFFFFF
+    classDef learn fill:#303030,stroke:#BFBFBF,color:#FFFFFF
+    classDef experiment fill:#3B3B3B,stroke:#A6A6A6,color:#FFFFFF
+    classDef build fill:#4A4A4A,stroke:#8C8C8C,color:#FFFFFF
+    classDef improve fill:#595959,stroke:#737373,color:#FFFFFF
 
     class A curiosity
     class B explore

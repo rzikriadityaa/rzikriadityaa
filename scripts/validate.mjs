@@ -64,6 +64,31 @@ for (const readme of readmes) {
   }
 }
 
+const brandingDirectory = resolve(root, "assets/branding");
+const themedFiles = [
+  ...readmes.map((file) => resolve(root, file)),
+  ...readdirSync(brandingDirectory)
+    .filter((file) => file.endsWith(".svg"))
+    .map((file) => resolve(brandingDirectory, file)),
+];
+
+for (const file of themedFiles) {
+  if (!existsSync(file)) continue;
+  const content = readFileSync(file, "utf8");
+  const fileLabel = relative(root, file);
+
+  for (const match of content.matchAll(/#([0-9a-f]{6})\b/gi)) {
+    const hex = match[1];
+    const red = Number.parseInt(hex.slice(0, 2), 16);
+    const green = Number.parseInt(hex.slice(2, 4), 16);
+    const blue = Number.parseInt(hex.slice(4, 6), 16);
+
+    if (red !== green || green !== blue) {
+      errors.push(`${fileLabel}: non-monochrome color "#${hex}"`);
+    }
+  }
+}
+
 const workflowsDirectory = resolve(root, ".github/workflows");
 for (const name of readdirSync(workflowsDirectory).filter((file) => /\.ya?ml$/.test(file))) {
   const workflow = readFileSync(resolve(workflowsDirectory, name), "utf8");

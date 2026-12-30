@@ -1,7 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="270" height="32" viewBox="0 0 270 32" role="img" aria-labelledby="title">
   <title id="title">Status: Student and Learner</title>
-  <rect x="0.5" y="0.5" width="269" height="31" rx="7" fill="#161B22" stroke="#30363D"/>
-  <path d="M7.5 0.5H82V31.5H7.5A7 7 0 0 1 0.5 24.5V7.5A7 7 0 0 1 7.5 0.5Z" fill="#A5D6FF"/>
-  <text x="41" y="21" text-anchor="middle" fill="#0D1117" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">STATUS</text>
-  <text x="176" y="21" text-anchor="middle" fill="#E6EDF3" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600">Student / Learner</text>
+  <defs>
+    <linearGradient id="label" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BDBDBD"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="269" height="31" rx="7" fill="#111111" stroke="#4D4D4D"/>
+  <path d="M7.5 0.5H82V31.5H7.5A7 7 0 0 1 0.5 24.5V7.5A7 7 0 0 1 7.5 0.5Z" fill="url(#label)"/>
+  <text x="41" y="21" text-anchor="middle" fill="#0A0A0A" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">STATUS</text>
+  <text x="176" y="21" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600">Student / Learner</text>
 </svg>

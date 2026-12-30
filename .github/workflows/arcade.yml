@@ -26,11 +26,17 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+
       - name: Generate Pac-Man contribution graph
         uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68 # main
         with:
           github_user_name: ${{ github.repository_owner }}
           games: "pacman"
+
+      - name: Apply monochrome theme to generated SVGs
+        run: node scripts/theme-pacman.mjs dist
 
       - name: Publish SVG files to pacman-output
         uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd # v3.1.0
