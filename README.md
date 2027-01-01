@@ -60,7 +60,7 @@ Outside technology, I enjoy **gaming, basketball, reading, and music**. I also e
 ## 🌐 Connect With Me
 Feel free to connect with me through the following social platforms.
 <p align="center">
-  <a href="https://www.instagram.com/rajazikriadityaabdullah_/" aria-label="Instagram">
+  <a href="https://www.instagram.com/rajazikriadityaabdullah_" aria-label="Instagram">
     <img src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Instagram.png" alt="Instagram" height="50">
   </a>
   &nbsp;
