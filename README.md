@@ -38,14 +38,14 @@ Outside technology, I enjoy **gaming, basketball, reading, music, and creative e
 ## 🌐 Connect With Me
 <p align="center">
   <a href="https://www.instagram.com/rajazikriadityaabdullah_/" aria-label="Instagram">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="30" height="30">
+    <img src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Instagram.png" alt="Instagram" height="50">
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;
   <a href="https://www.threads.com/@rajazikriadityaabdullah_" aria-label="Threads">
-    <img src="https://cdn.simpleicons.org/threads/111111/eeeeee" alt="Threads" width="30" height="30">
+    <img src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Threads.png" alt="Threads" height="50">
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;
   <a href="https://discord.com/users/1549013982617018378" aria-label="Discord">
-    <img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord" width="30" height="30">
+    <img src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Discord.png" alt="Discord" height="50">
   </a>
 </p>
