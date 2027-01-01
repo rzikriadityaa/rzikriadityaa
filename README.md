@@ -43,7 +43,6 @@ I also like creative exploration and keeping up with technology news.
 
 
 ## 🌐 Connect With Me
-
 <p align="center">
   <a href="https://www.instagram.com/rajazikriadityaabdullah_/" aria-label="Instagram">
     <img
@@ -52,7 +51,6 @@ I also like creative exploration and keeping up with technology news.
       height="44"
     >
   </a>
-  &nbsp;&nbsp;
   <a href="https://www.threads.com/@rajazikriadityaabdullah_" aria-label="Threads">
     <img
       src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Threads.png"
@@ -60,7 +58,6 @@ I also like creative exploration and keeping up with technology news.
       height="44"
     >
   </a>
-  &nbsp;&nbsp;
   <a href="https://discord.com/users/1549013982617018378" aria-label="Discord">
     <img
       src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Discord.png"
