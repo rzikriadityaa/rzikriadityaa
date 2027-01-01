@@ -26,6 +26,25 @@ I've explored **ChatGPT**, **Google Gemini**, and **Claude** to understand their
 
 
 
+## 🤖 AI Platforms
+These are the AI platforms I currently use to explore ideas, understand concepts, and support my learning.
+
+<p align="center">
+  <a href="https://chatgpt.com" aria-label="ChatGPT">
+    <img src="" alt="ChatGPT" height="50">
+  </a>
+  &nbsp;
+  <a href="https://gemini.google.com" aria-label="Google Gemini">
+    <img src="" alt="Google Gemini" height="50">
+  </a>
+  &nbsp;
+  <a href="https://claude.ai" aria-label="Claude">
+    <img src="" alt="Claude" height="50">
+  </a>
+</p>
+
+
+
 ## 🚀 Future Goals
 My long-term goal is to become an **AI Engineer** and build useful technology-based projects.
 
@@ -39,6 +58,7 @@ Outside technology, I enjoy **gaming, basketball, reading, and music**. I also e
 
 
 ## 🌐 Connect With Me
+Feel free to connect with me through the following social platforms.
 <p align="center">
   <a href="https://www.instagram.com/rajazikriadityaabdullah_/" aria-label="Instagram">
     <img src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Instagram.png" alt="Instagram" height="50">
