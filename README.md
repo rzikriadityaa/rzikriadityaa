@@ -26,20 +26,20 @@ I've explored **ChatGPT**, **Google Gemini**, and **Claude** to understand their
 
 
 
-## 🤖 AI Platforms
-These are the AI platforms I currently use to explore ideas, understand concepts, and support my learning.
+## 🤖 AI Tools
+The AI tools I currently use for learning, exploration, and everyday assistance.
 
 <p align="center">
   <a href="https://chatgpt.com" aria-label="ChatGPT">
-    <img src="" alt="ChatGPT" height="50">
+    <img src="./assets/logo/ai/foto_logo_aplikasi_ai_ChatGPT.png" alt="ChatGPT" height="50">
   </a>
   &nbsp;
   <a href="https://gemini.google.com" aria-label="Google Gemini">
-    <img src="" alt="Google Gemini" height="50">
+    <img src="./assets/logo/ai/foto_logo_aplikasi_ai_Google-Gemini.png" alt="Google Gemini" height="50">
   </a>
   &nbsp;
   <a href="https://claude.ai" aria-label="Claude">
-    <img src="" alt="Claude" height="50">
+    <img src="./assets/logo/ai/foto_logo_aplikasi_ai_Claude.png" alt="Claude" height="50">
   </a>
 </p>
 
