@@ -44,7 +44,7 @@ Outside technology, I enjoy **gaming, basketball, reading, and music**. I also e
     <img src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Instagram.png" alt="Instagram" height="50">
   </a>
   &nbsp;
-  <a href="https://www.threads.com/@rajazikriaditya_" aria-label="Threads">
+  <a href="https://www.threads.com/@rajazikriadityaabdullah_" aria-label="Threads">
     <img src="./assets/logo/social-media/foto_logo_aplikasi_media-sosial_Threads.png" alt="Threads" height="50">
   </a>
   &nbsp;
